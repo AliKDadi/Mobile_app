@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Main screen: Toolbar at the top, fragment container in the middle,
+     persistent bottom navigation bar at the base.
+
+     The Toolbar carries two theme overlays directly:
+       android:theme  - dark overlay, so the title and overflow icon are white
+       app:popupTheme - light overlay, so the overflow menu items are dark on
+                        a white background
+     Setting popupTheme on the Toolbar is honoured directly, unlike the
+     actionBarPopupTheme attribute on the application theme. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/primary_blue"
+        android:theme="@style/Theme.StudentPortal.Toolbar"
+        app:popupTheme="@style/Theme.StudentPortal.Popup"
+        app:title="@string/app_name"
+        app:titleTextColor="@color/always_white" />
+
+    <!-- Container where Home / Register / Courses fragments are swapped in -->
+    <FrameLayout
+        android:id="@+id/fragment_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Persistent bottom navigation bar with three destinations -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface_white"
+        app:itemIconTint="@color/primary_blue"
+        app:itemTextColor="@color/primary_blue"
+        app:menu="@menu/bottom_nav_menu" />
+
+</LinearLayout>

@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_bg_input_field.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_school_logo.png.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/school_logo.png"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_nav_courses.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_nav_courses.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_nav_register.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_nav_register.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/layout_activity_login.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/anim_fade_in.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/layout_activity_main.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_campus_building.jpg.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/campus_building.jpg"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_launcher_zetech.png.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_launcher_zetech.png"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/menu_top_app_bar_menu.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/menu/top_app_bar_menu.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/layout_fragment_courses.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/layout/fragment_courses.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/layout_fragment_register.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/anim_slide_in_right.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/anim/slide_in_right.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_eye_closed.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_eye_closed.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_bg_button_outline.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_eye_open.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_eye_open.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_nav_home.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_nav_home.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_dropdown.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_dropdown.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/anim_fade_out.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/anim/fade_out.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/layout_list_item_course.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/layout/list_item_course.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/layout_fragment_home.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_ic_settings.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/ic_settings.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_bg_info_panel.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/bg_info_panel.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-debug-37:/drawable_hero_scrim.xml.flat",
+        "source": "com.example.studentportal.app-main-39:/drawable/hero_scrim.xml"
+    }
+]

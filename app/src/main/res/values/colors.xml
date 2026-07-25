@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Zetech University brand navy, sampled from the official logo -->
+    <color name="primary_blue">#0A2240</color>
+    <color name="primary_dark">#061729</color>
+    <color name="accent_amber">#C8A227</color>
+
+    <!-- Surfaces and text: LIGHT mode values -->
+    <color name="background_light">#F5F7FA</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_grey">#616161</color>
+    <color name="campus_backdrop">#E8ECF2</color>
+    <color name="field_stroke">#D8DEE8</color>
+    <!-- Always white, in both modes: used for text drawn over the campus
+         photograph and on the filled navy button, where the surface colour
+         does not change with the theme. -->
+    <color name="always_white">#FFFFFF</color>
+</resources>

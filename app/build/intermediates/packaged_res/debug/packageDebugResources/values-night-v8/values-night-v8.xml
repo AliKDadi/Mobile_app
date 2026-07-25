@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent_amber">#E0B93A</color>
+    <color name="always_white">#FFFFFF</color>
+    <color name="background_light">#121417</color>
+    <color name="campus_backdrop">#1E2227</color>
+    <color name="field_stroke">#3A4149</color>
+    <color name="primary_blue">#1B3A63</color>
+    <color name="primary_dark">#0A2240</color>
+    <color name="surface_white">#1E2227</color>
+    <color name="text_dark">#ECEFF1</color>
+    <color name="text_grey">#B0B6BD</color>
+    <style name="Theme.StudentPortal.Popup" parent="ThemeOverlay.MaterialComponents.Dark">
+        <item name="android:colorBackground">@color/surface_white</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_dark</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+</resources>

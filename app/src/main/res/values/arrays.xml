@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Zetech University programmes, taken from the official degree and
+         diploma programme pages on zetech.ac.ke.
+
+         Held as string-array resources rather than in code, so the lists are
+         translatable and live with the other project resources.
+
+         IMPORTANT: department_course_details must stay in the same order and
+         hold the same number of items as department_courses. The two arrays
+         are read together by index. -->
+    <string-array name="department_courses">
+        <item>BSc Information Technology (BIT)</item>
+        <item>BSc Computer Science (BCS)</item>
+        <item>BSc Software Engineering (BSE)</item>
+        <item>BSc Data Science and Analytics (BDSA)</item>
+        <item>Bachelor of Business Information Technology (BBIT)</item>
+        <item>Bachelor of Business Administration and Management (BBAM)</item>
+        <item>Bachelor of Commerce (BCOM)</item>
+        <item>Diploma in Information Technology (DIT)</item>
+        <item>Diploma in Software Engineering (DSE)</item>
+        <item>Diploma in Cyber Security and Forensics (DCF)</item>
+        <item>Diploma in Business Information Technology (DBIT)</item>
+        <item>Diploma in Business Management and Administration (DBMA)</item>
+    </string-array>
+
+    <string-array name="department_course_details">
+        <item>Degree \u2022 Business systems support, data storage, security and enterprise architecture</item>
+        <item>Degree \u2022 Computational thinking, programming, databases and system development</item>
+        <item>Degree \u2022 Designing, coding and testing dependable, secure software systems</item>
+        <item>Degree \u2022 Data collection, analysis and interpretation for data-informed innovation</item>
+        <item>Degree \u2022 Software development combined with accounting and operations management</item>
+        <item>Degree \u2022 Management roles, critical thinking and organisational leadership</item>
+        <item>Degree \u2022 Accounting, finance, banking, marketing and human resources</item>
+        <item>Diploma \u2022 Grounding in computing and ICT knowledge for national and international markets</item>
+        <item>Diploma \u2022 Programming, database development, project planning and collaboration</item>
+        <item>Diploma \u2022 Vulnerability analysis, threat monitoring and incident forensics</item>
+        <item>Diploma \u2022 Computing with business orientation and development skills</item>
+        <item>Diploma \u2022 Functional areas of business management for work-experienced learners</item>
+    </string-array>
+</resources>

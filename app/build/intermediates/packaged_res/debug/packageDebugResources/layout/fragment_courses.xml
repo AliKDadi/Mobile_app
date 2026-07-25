@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen 4: Course List. Exactly 2 structural views. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_light">
+
+    <!-- View 1: Section title header -->
+    <TextView
+        android:id="@+id/textview_courses_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="@string/courses_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_dark"
+        android:gravity="center" />
+
+    <!-- View 2: Scrollable list of sample course names (populated in CoursesFragment.java) -->
+    <ListView
+        android:id="@+id/listview_courses"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="@color/primary_blue"
+        android:dividerHeight="1dp" />
+
+</LinearLayout>

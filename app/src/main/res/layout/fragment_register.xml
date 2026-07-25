@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen 3: Student Registration Form. Exactly 5 structured views. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_light">
+
+    <!-- View 1: Section title header -->
+    <TextView
+        android:id="@+id/textview_register_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="24dp"
+        android:text="@string/register_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary_dark"
+        android:gravity="center" />
+
+    <!-- View 2: Full name input -->
+    <EditText
+        android:id="@+id/edittext_full_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/text_dark"
+        android:textColorHint="@color/text_grey"
+        android:hint="@string/hint_full_name"
+        android:inputType="textPersonName"
+        android:autofillHints="name" />
+
+    <!-- View 3: Enrolled course input.
+         A plain EditText, as the brief requires three EditText views on this
+         screen. It is made non-typable (focusable="false") and opens a course
+         picker dialog on tap, handled in RegisterFragment.kt, so the user
+         selects from the catalogue rather than free-typing. -->
+    <EditText
+        android:id="@+id/edittext_course"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:textColor="@color/text_dark"
+        android:textColorHint="@color/text_grey"
+        android:hint="@string/hint_course"
+        android:inputType="none"
+        android:focusable="false"
+        android:clickable="true"
+        android:cursorVisible="false"
+        android:drawableEnd="@drawable/ic_dropdown"
+        android:drawablePadding="8dp"
+        android:importantForAutofill="no" />
+
+    <!-- View 4: Numeric input restricted to student age -->
+    <EditText
+        android:id="@+id/edittext_age"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="32dp"
+        android:textColor="@color/text_dark"
+        android:textColorHint="@color/text_grey"
+        android:hint="@string/hint_age"
+        android:inputType="number"
+        android:importantForAutofill="no" />
+
+    <!-- View 5: Wide submit button -->
+    <Button
+        android:id="@+id/button_register"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_register"
+        android:backgroundTint="@color/primary_blue" />
+
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom navigation bar: three navigation destinations.
+     Icons are project vector drawables rather than framework glyphs, so they
+     match one another in weight and read clearly at navigation-bar size. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="@string/menu_home" />
+    <item
+        android:id="@+id/nav_register"
+        android:icon="@drawable/ic_nav_register"
+        android:title="@string/menu_register" />
+    <item
+        android:id="@+id/nav_courses"
+        android:icon="@drawable/ic_nav_courses"
+        android:title="@string/menu_courses" />
+</menu>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- DayNight: resolves to the light or dark colour set depending on the
+         mode selected in Settings (AppCompatDelegate.setDefaultNightMode). -->
+    <style name="Theme.StudentPortal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_amber</item>
+        <item name="android:windowBackground">@color/background_light</item>
+
+        <!-- Text colours reference the same names in both modes -->
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textColorHint">@color/text_grey</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_grey</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+    </style>
+
+    <!-- Toolbar overlay: dark surface, so the title and overflow icon are white.
+         Applied via android:theme on the Toolbar itself. -->
+    <style name="Theme.StudentPortal.Toolbar"
+        parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/always_white</item>
+    </style>
+
+    <!-- Overflow popup: applied via app:popupTheme on the Toolbar, which is
+         honoured directly by the Toolbar rather than going through the
+         actionBarPopupTheme attribute. -->
+    <style name="Theme.StudentPortal.Popup"
+        parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="android:colorBackground">@color/surface_white</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_dark</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+
+</resources>

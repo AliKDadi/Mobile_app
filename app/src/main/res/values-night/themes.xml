@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark-mode override of the overflow popup.
+         ThemeOverlay.MaterialComponents has no DayNight variant, so the Light
+         overlay is declared in values/themes.xml and this Dark one replaces it
+         in night mode. Colour references are identical; only the parent differs. -->
+    <style name="Theme.StudentPortal.Popup"
+        parent="ThemeOverlay.MaterialComponents.Dark">
+        <item name="android:colorBackground">@color/surface_white</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_dark</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+</resources>

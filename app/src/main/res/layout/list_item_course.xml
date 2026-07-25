@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Row layout for the ListView on the Courses screen.
+
+     This is a row template, not part of fragment_courses.xml, so the Courses
+     screen itself still contains exactly the two views the brief requires
+     (one TextView header and one ListView).
+
+     Each row shows the course name above a short detail line. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/surface_white"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:paddingTop="14dp"
+    android:paddingBottom="14dp">
+
+    <!-- Course name -->
+    <TextView
+        android:id="@+id/textview_course_row"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_dark" />
+
+    <!-- Short course detail: duration and subject focus -->
+    <TextView
+        android:id="@+id/textview_course_detail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:textSize="13sp"
+        android:textColor="@color/text_grey"
+        android:lineSpacingExtra="2dp" />
+
+</LinearLayout>

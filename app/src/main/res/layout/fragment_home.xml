@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Screen 2: Dashboard Home.
+     A hero banner (campus photo with the university name and motto overlaid)
+     sits above the administrator summary.
+
+     View count: exactly 3 content views —
+       1 ImageView  (campus_building, the hero photo)
+       2 TextView   (hero title/motto block, and the admin summary block)
+     FrameLayout and LinearLayout are containers, not content views. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light">
+
+    <!-- Hero banner: photo with text drawn on top -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="220dp">
+
+        <!-- View 1: campus photograph, cropped to fill the banner -->
+        <ImageView
+            android:id="@+id/imageview_campus"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:src="@drawable/campus_building"
+            android:scaleType="centerCrop"
+            android:contentDescription="@string/campus_description" />
+
+        <!-- View 2: university name and motto, overlaid on the photo.
+             The scrim background keeps the white text legible. -->
+        <TextView
+            android:id="@+id/textview_school_name"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/hero_scrim"
+            android:gravity="center"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:text="@string/school_name"
+            android:textAlignment="center"
+            android:textColor="@color/always_white"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="4dp"
+            android:shadowColor="#80000000"
+            android:shadowDx="0"
+            android:shadowDy="2"
+            android:shadowRadius="6" />
+
+    </FrameLayout>
+
+    <!-- View 3: registered students information panel — signed-in
+         administrator, how many student records are held, and the most
+         recent registrations. Styled as a card so it reads as a distinct
+         information area rather than loose text. Populated in HomeFragment.kt. -->
+    <TextView
+        android:id="@+id/textview_school_motto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginTop="18dp"
+        android:background="@drawable/bg_info_panel"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:paddingTop="18dp"
+        android:paddingBottom="18dp"
+        android:textColor="@color/text_dark"
+        android:textSize="15sp"
+        android:lineSpacingExtra="6dp"
+        android:fontFamily="sans-serif" />
+
+</LinearLayout>

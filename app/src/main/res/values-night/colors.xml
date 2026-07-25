@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand navy is kept, lightened slightly so it reads on a dark surface -->
+    <color name="primary_blue">#1B3A63</color>
+    <color name="primary_dark">#0A2240</color>
+    <color name="accent_amber">#E0B93A</color>
+
+    <!-- Surfaces and text: DARK mode values.
+         Every name here matches values/colors.xml, so the same layout
+         references resolve to the correct colour in each mode. -->
+    <color name="background_light">#121417</color>
+    <color name="surface_white">#1E2227</color>
+    <color name="text_dark">#ECEFF1</color>
+    <color name="text_grey">#B0B6BD</color>
+    <color name="campus_backdrop">#1E2227</color>
+    <color name="field_stroke">#3A4149</color>
+    <!-- Always white, in both modes: used for text drawn over the campus
+         photograph and on the filled navy button, where the surface colour
+         does not change with the theme. -->
+    <color name="always_white">#FFFFFF</color>
+</resources>

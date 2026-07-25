@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="department_course_details">
+        <item>Degree \u2022 Business systems support, data storage, security and enterprise architecture</item>
+        <item>Degree \u2022 Computational thinking, programming, databases and system development</item>
+        <item>Degree \u2022 Designing, coding and testing dependable, secure software systems</item>
+        <item>Degree \u2022 Data collection, analysis and interpretation for data-informed innovation</item>
+        <item>Degree \u2022 Software development combined with accounting and operations management</item>
+        <item>Degree \u2022 Management roles, critical thinking and organisational leadership</item>
+        <item>Degree \u2022 Accounting, finance, banking, marketing and human resources</item>
+        <item>Diploma \u2022 Grounding in computing and ICT knowledge for national and international markets</item>
+        <item>Diploma \u2022 Programming, database development, project planning and collaboration</item>
+        <item>Diploma \u2022 Vulnerability analysis, threat monitoring and incident forensics</item>
+        <item>Diploma \u2022 Computing with business orientation and development skills</item>
+        <item>Diploma \u2022 Functional areas of business management for work-experienced learners</item>
+    </string-array>
+    <string-array name="department_courses">
+        <item>BSc Information Technology (BIT)</item>
+        <item>BSc Computer Science (BCS)</item>
+        <item>BSc Software Engineering (BSE)</item>
+        <item>BSc Data Science and Analytics (BDSA)</item>
+        <item>Bachelor of Business Information Technology (BBIT)</item>
+        <item>Bachelor of Business Administration and Management (BBAM)</item>
+        <item>Bachelor of Commerce (BCOM)</item>
+        <item>Diploma in Information Technology (DIT)</item>
+        <item>Diploma in Software Engineering (DSE)</item>
+        <item>Diploma in Cyber Security and Forensics (DCF)</item>
+        <item>Diploma in Business Information Technology (DBIT)</item>
+        <item>Diploma in Business Management and Administration (DBMA)</item>
+    </string-array>
+    <color name="accent_amber">#C8A227</color>
+    <color name="always_white">#FFFFFF</color>
+    <color name="background_light">#F5F7FA</color>
+    <color name="campus_backdrop">#E8ECF2</color>
+    <color name="field_stroke">#D8DEE8</color>
+    <color name="primary_blue">#0A2240</color>
+    <color name="primary_dark">#061729</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_grey">#616161</color>
+    <string name="app_name">Admin Portal</string>
+    <string name="appearance">Appearance</string>
+    <string name="appearance_dark">Dark</string>
+    <string name="appearance_light">Light</string>
+    <string name="appearance_system">Follow system</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_register">Register Student</string>
+    <string name="btn_submit">Submit</string>
+    <string name="campus_description">Zetech University Main Campus Building</string>
+    <string name="cancel">Cancel</string>
+    <string name="courses_title">Available Department Courses</string>
+    <string name="dash_admin">Signed in as %1$s (Administrator)</string>
+    <string name="dash_empty">No students registered yet.\nUse the Register tab to add the first one.</string>
+    <string name="dash_heading">REGISTERED STUDENTS</string>
+    <string name="dash_recent">Recent registrations</string>
+    <string name="dash_records_many">%1$d students registered</string>
+    <string name="dash_records_one">1 student registered</string>
+    <string name="err_age_empty">Enter the age</string>
+    <string name="err_age_number">Age must be a number</string>
+    <string name="err_age_range">Age must be between 16 and 100</string>
+    <string name="err_course">Select a course</string>
+    <string name="err_login_email">Enter a valid email address</string>
+    <string name="err_login_name">Enter your name</string>
+    <string name="err_login_password">Password must be at least 4 characters</string>
+    <string name="err_name">Enter the full name</string>
+    <string name="err_wrong_password">Incorrect password</string>
+    <string name="hint_age">Student Age</string>
+    <string name="hint_course">Enrolled Course</string>
+    <string name="hint_email">Staff Email Address</string>
+    <string name="hint_full_name">Student Full Name</string>
+    <string name="hint_name">Administrator Name</string>
+    <string name="hint_password">Access Password</string>
+    <string name="logo_description">Zetech University Logo</string>
+    <string name="menu_courses">Courses</string>
+    <string name="menu_home">Home</string>
+    <string name="menu_logout">Logout</string>
+    <string name="menu_register">Register</string>
+    <string name="menu_settings">Settings</string>
+    <string name="msg_account_created">Administrator account created. Welcome, %1$s</string>
+    <string name="msg_account_failed">Could not create account</string>
+    <string name="msg_logged_out">Logged out</string>
+    <string name="msg_login_failed">Login failed</string>
+    <string name="msg_registered">Student registered: %1$s (%2$s)</string>
+    <string name="msg_save_failed">Could not save student</string>
+    <string name="msg_welcome_back">Welcome back, %1$s</string>
+    <string name="register_title">New Student Registration</string>
+    <string name="school_motto">Inventing the future.</string>
+    <string name="school_name">Zetech University</string>
+    <string name="select_course">Select Course</string>
+    <style name="Theme.StudentPortal" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary_blue</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_amber</item>
+        <item name="android:windowBackground">@color/background_light</item>
+
+        
+        <item name="android:textColor">@color/text_dark</item>
+        <item name="android:textColorHint">@color/text_grey</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_grey</item>
+        <item name="android:fontFamily">sans-serif</item>
+
+    </style>
+    <style name="Theme.StudentPortal.Popup" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="android:colorBackground">@color/surface_white</item>
+        <item name="android:textColorPrimary">@color/text_dark</item>
+        <item name="android:textColorSecondary">@color/text_dark</item>
+        <item name="android:textColor">@color/text_dark</item>
+    </style>
+    <style name="Theme.StudentPortal.Toolbar" parent="ThemeOverlay.MaterialComponents.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/always_white</item>
+    </style>
+</resources>

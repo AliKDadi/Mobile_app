@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.studentportal.app-mergeDebugResources-36:/layout/activity_login.xml",
+        "source": "com.example.studentportal.app-main-39:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.example.studentportal.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-mergeDebugResources-36:/layout/fragment_register.xml",
+        "source": "com.example.studentportal.app-main-39:/layout/fragment_register.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-mergeDebugResources-36:/layout/fragment_courses.xml",
+        "source": "com.example.studentportal.app-main-39:/layout/fragment_courses.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-mergeDebugResources-36:/layout/list_item_course.xml",
+        "source": "com.example.studentportal.app-main-39:/layout/list_item_course.xml"
+    },
+    {
+        "merged": "com.example.studentportal.app-mergeDebugResources-36:/layout/fragment_home.xml",
+        "source": "com.example.studentportal.app-main-39:/layout/fragment_home.xml"
+    }
+]
